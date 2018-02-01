@@ -3,4 +3,5 @@ Welcome to the TychePlot wiki!
 Scripts:
 
 * [Plot](Plot)
-** [OLEDPlot](OLEDPlot)
+   - [OLEDPlot](OLEDPlot)
+   - [SpectraPlot](SpectraPlot)
