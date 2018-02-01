@@ -1,5 +1,6 @@
 Welcome to the TychePlot wiki!
 
-Features:
+Scripts:
 
-[OLEDPlot](OLEDPlot)
+* [Plot](Plot)
+** [OLEDPlot](OLEDPlot)
