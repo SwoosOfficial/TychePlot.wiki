@@ -9,5 +9,7 @@ Scripts:
    - [ReflectoPlot](ReflectoPlot)
    - [ProfiloPlot](ProfiloPlot)
 
+Ipython Notebooks:
+
 * [PlotQV](PlotQV)
    - [OLEDcompPlotQV](OLEDcompPlotQV)
