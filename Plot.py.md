@@ -5,4 +5,4 @@ Thus any parameter present will also be applyable to the child scripts.
 
 * Required Input parameters:
     - name:
-         The name is used for the filename of the output file (if not given specifically)
+         + The name is used for the filename of the output file (if not given specifically)
