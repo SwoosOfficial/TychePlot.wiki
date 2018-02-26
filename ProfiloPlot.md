@@ -1,0 +1,1 @@
+ProfiloPlot is specifically designed for detecting step heights of profilometric data.
