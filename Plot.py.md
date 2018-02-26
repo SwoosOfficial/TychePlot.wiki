@@ -93,6 +93,15 @@ Thus any parameter present will also be applyable to the child scripts.
          + Type: `Boolean`
          + Default: `True`
          + If `False` the the data of the right y axis will not be indicated in the legend.
+    -showColAxType:
+         + Type: `Tuple`
+         + Default: `["","lin","lin","lin"]`
+         + Each element keeps the type of the scale on the for the respective column. This value will be used for matplotlib.pyplot's `set_xscale()` or `set_yscale()` to set the scale for each respective column.
+    -xAxisLim:
+         + Type: `Tuple`
+         + Default: `None`
+         + Format: `(lower_xLimValue,upper_xLimValue)`
+         + The value is for cutting the bottom x-axis.
 
 
 
