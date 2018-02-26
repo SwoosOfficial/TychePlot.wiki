@@ -1,0 +1,1 @@
+This notebook, visualizes absorption spectra, by given transmission and reflection data.
