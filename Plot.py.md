@@ -16,10 +16,22 @@ Thus any parameter present will also be applyable to the child scripts.
 * Optional Input parameters:
     - fileFormat:
          + Type: `Dictonary`
+         + Default: `{"separator":"\t", "skiplines":1}`
          + The fileformat dictionary contains data which will be passed to the [Filereader.py](Filereader.py) script
          + Most frequent Keys: `separator, skiplines`
     - showColTup:
          + Type: `Tuple`
+         + Default: `(2,3)`
+         + Format: `(showColumn_leftAxis,showColumn_rightAxis)`
+         + This tuple declares which columns of the data should be showed in the Plot.
+         + Zero means do not show that axis.
+    - xLim:
+         + Type: `Tuple`
+         + Default: `None`
+         + Format: `(lower_xLimValue,upper_xLimValue)`
+         + This tuple declares which columns of the data should be showed in the Plot.
+         + Zero means do not show that axis.
+
 
 
 
