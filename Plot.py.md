@@ -36,7 +36,7 @@ Thus any parameter present will also be applyable to the child scripts.
          + Type: `Tuple`
          + Default: `None`
          + Format: `(lower_xLimValue,upper_xLimValue)`
-         + This tuple declares limits for the x Column **before** data processing (at the end of `Plot.processData()`).
+         + This tuple declares limits for the x Column **before** data processing (at the start of `self.processData()`).
 
 
 
