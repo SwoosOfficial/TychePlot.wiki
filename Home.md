@@ -2,7 +2,7 @@ Welcome to the TychePlot wiki!
 
 Scripts:
 
-* [Plot](Plot)
+* [Plot.py](Plot)
    - [OLEDPlot](OLEDPlot)
    - [SpectraPlot](SpectraPlot)
    - [OLEDSimPlot](OLEDSimPlot)
@@ -11,5 +11,12 @@ Scripts:
 
 Ipython Notebooks:
 
-* [PlotQV](PlotQV)
+* [Plot](Plot)
+   - [OLEDPlot](OLEDPlot)
+   - [SpectraPlot](SpectraPlot)
+   - [OLEDSimPlot](OLEDSimPlot)
+   - [ReflectoPlot](ReflectoPlot)
+   - [ProfiloPlot](ProfiloPlot)
+
+* [PlotQV.ipynb](PlotQV)
    - [OLEDcompPlotQV](OLEDcompPlotQV)
