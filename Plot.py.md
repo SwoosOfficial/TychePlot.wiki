@@ -51,6 +51,58 @@ Thus any parameter present will also be applyable to the child scripts.
          + Default: `None`
          + Format: `(generalFontsizeInPt,axesLabelFontsizeInPt,legendFontsizeInPt,xTickFontsizeInPt,yTickFontsizeInPt)`
          + This tuple overrides the default fontsizes if not None
+    - averageMedian:
+         + Type: `Boolean`
+         + Default: `False`
+         + If true the median (numpy.median()) is used to determine the average value of given data; If false the arithmetic mean (numpy.average()) is used.
+    - xCol:
+         + Type: `Integer`
+         + Default: `1`
+         + The value saves the column to be used for x-axis. This column is valid after data processing.
+    - xCol2:
+         + Type: `Integer`
+         + Default: `0`
+         + If 0 no second x-axis will be generated.
+         + The value saves the column to be used for a second x-axis at the top. This column is valid after data processing.
+    - xColOrig:
+         + Type: `Integer`
+         + Default: `1`
+         + The value saves the column to be used for the x column. This column is only valid **before** data processing. It is used for calculations within `processData()` (by child classes).
+    - title:
+         + Type: `String`
+         + Default: `None`
+         + The value saves a title which will be displayed on top of the Plot.
+    - HWratio:
+         + Type: `Float`
+         + Default: `0.75`
+         + The value saves the height to width ratio of the figure. Per default a 4:3 width to height ratio is used so 3/4=0.75
+    - fig_width_pt:
+         + Type: `Float`
+         + Default: `448.13095`
+         + The value saves the width of the figure. Default is the pdfLatex textwidth of a document type `scrartcl` with option `a4paper`
+         + The heigth will be calculated based on the width and the `HWratio`
+    - titleBool:
+         + Type: `Boolean`
+         + Default: `True`
+         + If true title will be shown above the Plot, else not.
+    - legendEdgeSize:
+         + Type: `Float`
+         + Default: `1`
+         + This value keeps the linewidth of the legends bordering line.
+    - ax2Labels:
+         + Type: `Boolean`
+         + Default: `True`
+         + If `False` the the data of the right y axis will not be indicated in the legend.
+
+
+
+
+
+
+
+
+
+
 
 
 
