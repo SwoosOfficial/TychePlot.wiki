@@ -1,13 +1,13 @@
 Welcome to the TychePlot wiki!
 
-Scripts:
+Python Scripts:
 
-* [Plot.py](Plot)
-   - [OLEDPlot](OLEDPlot)
-   - [SpectraPlot](SpectraPlot)
-   - [OLEDSimPlot](OLEDSimPlot)
-   - [ReflectoPlot](ReflectoPlot)
-   - [ProfiloPlot](ProfiloPlot)
+* [Plot.py](Plot.py)
+   - [OLEDPlot.py](OLEDPlot.py)
+   - [SpectraPlot.py](SpectraPlot.py)
+   - [OLEDSimPlot.py](OLEDSimPlot.py)
+   - [ReflectoPlot.py](ReflectoPlot.py)
+   - [ProfiloPlot.py](ProfiloPlot.py)
 
 Ipython Notebooks:
 
