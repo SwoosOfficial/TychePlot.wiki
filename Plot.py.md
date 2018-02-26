@@ -5,4 +5,21 @@ Thus any parameter present will also be applyable to the child scripts.
 
 * Required Input parameters:
     - name:
+         + Type: String
          + The name is used for the filename of the output file (if not given specifically)
+    - fileList:
+         + Type: List or Tuply
+         + Format: [[sample_A_measurement_1_filename,sample_A_measurement_2_filename],[sample_B_measurement_1_filename,sample_B_measurement_2_filename]]
+         + The fileList has to be a list or tuple with the raw data filenames.
+         + The fileList has to be nested where the elements of fileList are list of datafilenames of the same sample (the average will be calculated based on the sublists).
+
+* Optional Input parameters:
+    - fileFormat:
+         + Type: Dictonary
+         + The fileformat dictionary contains data which will be passed to the [Filereader.py](Filereader.py) script
+         + Most frequent Keys: separator, skiplines
+    - showColTup:
+         + Type: Tuple
+
+
+
