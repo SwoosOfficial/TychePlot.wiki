@@ -45,7 +45,12 @@ Thus any parameter present will also be applyable to the child scripts.
     - scaleX:
          + Type: `Float`
          + Default: `1`
-         + This value scales the figure size including linewidths (mostly every rcParam of matplotlib; see `_scaleRCParams()`)
+         + This value defines the scaling of the figure's size including its linewidths (mostly every rcParam of matplotlib; see `_scaleRCParams()`)
+    - customFontsize:
+         + Type: `Tuple`
+         + Default: `None`
+         + Format: `(generalFontsizeInPt,axesLabelFontsizeInPt,legendFontsizeInPt,xTickFontsizeInPt,yTickFontsizeInPt)`
+         + This tuple overrides the default fontsizes if not None
 
 
 
