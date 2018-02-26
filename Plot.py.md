@@ -24,12 +24,12 @@ Thus any parameter present will also be applyable to the child scripts.
          + Default: `(2,3)`
          + Format: `(showColumn_leftAxis,showColumn_rightAxis)`
          + This tuple declares which columns of the data should be showed in the Plot.
-         + Zero means do not show that axis.
+         + Zero means do not show that axis (only for valid for right axis; left axis is obligatory).
     - xLim:
          + Type: `Tuple`
          + Default: `None`
          + Format: `(lower_xLimValue,upper_xLimValue)`
-         + This tuple declares limits for the x Column **after** data processing (at the end of `Plot.processData()`).
+         + This tuple declares limits for the x Column **after** data processing (at the end of `processData()`).
          + abstract only for use in child classes.
 
     - xLimOrig:
@@ -37,6 +37,15 @@ Thus any parameter present will also be applyable to the child scripts.
          + Default: `None`
          + Format: `(lower_xLimValue,upper_xLimValue)`
          + This tuple declares limits for the x Column **before** data processing (at the start of `self.processData()`).
+    - yLim:
+         + Type: `Tuple`
+         + Default: `None`
+         + Format: `(lower_xLimValue_leftAxis,upper_xLimValue_leftAxis)` or `((lower_xLimValue_leftAxis,upper_xLimValue_leftAxis),(lower_xLimValue_rightAxis,upper_xLimValue_rightAxis))`
+         + This tuple declares limits for the (respective) y-Axes.
+    - scaleX:
+         + Type: `Float`
+         + Default: `1`
+         + This value scales the figure size including linewidths (mostly every rcParam of matplotlib; see `_scaleRCParams()`)
 
 
 
