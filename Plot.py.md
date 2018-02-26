@@ -29,8 +29,15 @@ Thus any parameter present will also be applyable to the child scripts.
          + Type: `Tuple`
          + Default: `None`
          + Format: `(lower_xLimValue,upper_xLimValue)`
-         + This tuple declares which columns of the data should be showed in the Plot.
-         + Zero means do not show that axis.
+         + This tuple declares limits for the x Column **after** data processing (at the end of `Plot.processData()`).
+         + abstract only for use in child classes.
+
+    - xLimOrig:
+         + Type: `Tuple`
+         + Default: `None`
+         + Format: `(lower_xLimValue,upper_xLimValue)`
+         + This tuple declares limits for the x Column **before** data processing (at the end of `Plot.processData()`).
+
 
 
 
