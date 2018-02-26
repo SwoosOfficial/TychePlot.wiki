@@ -11,7 +11,7 @@ Python Scripts:
 
 Ipython Notebooks:
 
-* [Plot](Plot)
+* Plot
    - [OLEDPlot](OLEDPlot)
    - [SpectraPlot](SpectraPlot)
    - [OLEDSimPlot](OLEDSimPlot)
